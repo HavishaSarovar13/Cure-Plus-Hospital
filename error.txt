@@ -1,0 +1,37 @@
+C:\Users\HAVISHA V SAROVAR\Desktop\med\Cure-Plus-Hospital-1> npm run build
+
+> creplus-hospitals@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.3
+
+   Creating an optimized production build ...
+Failed to compile.
+
+./src/app/hospital/[slug]/page.tsx
+Module not found: Can't resolve './component/AboutSection'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./src/app/hospital/[slug]/page.tsx
+Module not found: Can't resolve './component/Banner'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./src/app/hospital/[slug]/page.tsx
+Module not found: Can't resolve './component/ContactSection'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./src/app/hospital/[slug]/page.tsx
+Module not found: Can't resolve './component/FooterSection'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./src/app/hospital/[slug]/page.tsx
+Module not found: Can't resolve './component/HeroSection'
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+> Build failed because of webpack errors
